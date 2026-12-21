@@ -3,6 +3,7 @@ const welcomeScreen = document.getElementById("welcome-screen");
 const gameScreen = document.getElementById("game-screen");
 const questionText = document.getElementById("question-text");
 const answerOptions = document.getElementById("answer-options");
+const answerFeedback = document.getElementById("answer-feedback")
 
 // Hide Home screen when start button gets clicked. 
 startButton.addEventListener("click",function(){
@@ -47,4 +48,25 @@ answerBtn.textContent = currentQuestion.options[i];
 answerBtn.classList.add("answer-btn")
 
 answerOptions.appendChild(answerBtn);
+
+// Check the answer of the clicked button
+answerBtn.addEventListener("click",function(){
+    // highlight the selected answer
+    answerBtn.classList.add("selected");
+
+    if (i === currentQuestion.answer){
+        answerFeedback.textContent = "Correct!";
+    }else {
+        answerFeedback.textContent = "Incorrect!";
+    }
+
+    // Disable all buttons
+    let allButtons = answerOptions.querySelectorAll("button");
+
+    for (let j = 0; j < allButtons.length; j++) {
+        allButtons[j].disabled = true;
+    }
+
+});
+
 }

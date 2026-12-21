@@ -138,7 +138,7 @@ h1 span {
 
  .game-layout {
     width: 100%;
-    height: 80vh;
+    height: 90vh;
     padding: 10px;
     display: grid;
     grid-template-columns: 1fr 2fr 1fr;
@@ -153,6 +153,11 @@ h1 span {
 
 } 
 
+#question-text {
+    margin-top: 60px;
+    font-size: 2rem;
+}
+
 .game-sidebar {
       background-color: #151b2b53;
    border-radius: 8px;
@@ -163,7 +168,20 @@ h1 span {
     background-color: #151b2b53;
    border-radius: 8px;
     border: 1px solid #a1a1aa3b;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
 }
+
+.prize-ladder ol li{
+    padding: 5px;
+    /* margin: 5px; */
+    font-size: 16px;
+}
+
+
 
 .question-content h2 {
     margin-top: 60px;
@@ -173,11 +191,71 @@ h1 span {
     padding: 12px 16px;
     margin: 20px;
     width: 220px;
+    border-radius: 8px;
+    border: none;
+    transition: background-color 0.3s ease;
+}
+
+.answer-btn:hover {
+    background-color: var(--purple);
+    color: var(--white); 
 }
 
 .answer-options {
     margin:20px 0 0 25px;
 }
+
+.answer-btn.selected {
+    background-color: #A78BFA;
+    color: #ffffff;
+    border-color: #A78BFA;
+}
+
+.answer-btn:disabled {
+      pointer-events: none;/* prevents mouse interactions after selection */
+}
+
+#answer-feedback {
+    font-size: 3rem;
+    font-family:monospace;
+    width: fit-content;
+    margin:20px auto;
+    color: var(--purple);
+}
+
+
+/* BOTTOM TOOLBAR */
+.bottom-toolbar {
+    font-size: 0.8rem;
+    color: var(--text-lgt);
+    display: flex;
+    justify-content: space-between;
+    padding: 0 10px;
+}
+
+.bottom-toolbar ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    color: var(--text-lgt);
+    opacity: 0.8;
+    
+}
+
+/* PRIZE LADDER */
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
