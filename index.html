@@ -3,14 +3,101 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Buddyquest</title>
+    <title>Who wants to be a Frontend Dev?</title>
 
 <!-- Stylesheet -->
- <link rel="stylesheet" href="./assets/css/">
+ <link rel="stylesheet" href="./assets/css/style.css">
 
 </head>
 <body>
-    
+    <main class="game-container">
+        <!-- Home screen -->
+        <section id="welcome-screen">
+            <h1>Who wants to be a <span>Frontend Developer?</span></h1>
+            <p>Think like a developer. Play to win.</p>
+            <div id="user-info">
+                <input type="text" id="user-input" placeholder="Enter your name">
+                <button id="start-btn">START GAME</button>
+            </div>
+        </section>
+<!--Game section  -->
+<section id="game-screen" class="hidden">
+ <header class="topbar">
+
+    <div class="topbar-left">
+
+        <nav class="navigation">
+            <a href="./index.html"><img src="./assets/images/logo.png" alt="Game logo"></a>
+
+            <ul>
+                <li>File</li>
+                <li>Edit</li>
+                <li>Selection</li>
+                <li>View</li>
+                <li>Go</li>
+                <li>Run</li>
+                <li>...</li>
+            </ul>
+        </nav>
+    </div>
+
+    <div class="topbar-title">
+        <h2>WHO WANTS TO BE A FRONTEND DEVELOPER?</h2>
+    </div>
+            <div class="nav-icons">
+                <span>&minus;</span>
+                <span>&Square;</span>
+                <span>&times;</span>
+            </div>
+        </header>
+
+    <div class="game-layout">
+        
+<aside class="game-sidebar">
+
+    <div class="timer-section">
+        <h3>TIME LEFT</h3>
+        <p class="timer">30</p>
+    </div>
+
+    <div class="lifelines-section">
+        <h3>LIFELINES</h3>
+
+        <button class="lifeline-btn">
+            50:50
+        </button>
+
+        <button class="lifeline-btn">
+            Ask the Audience
+        </button>
+
+        <button class="lifeline-btn">
+            Ask a Developer
+        </button>
+    </div>
+
+</aside>
+
+        <div class="question-panel">
+            <div class="question-content">
+                <div class="question-heading">
+                    <span>question_01.js</span>
+                </div>
+                <h2>What does HTML stand for?</h2>
+                <div class="answer-options">
+                    <button class="answer-btn">A. Hyper Text Markup Language</button>
+                    <button class="answer-btn">B. High Tech Modern Language</button>
+                    <button class="answer-btn">C. Hyper Transfer Main Language</button>
+                    <button class="answer-btn">D. Home Tool Markup Language</button>                </div>
+            </div>
+        </div>
+        <aside class="prize-ladder">
+            Prize
+        </aside>
+
+    </div>
+</section>
+    </main>
 
     <script src="./assets/js/script.js"></script>
 </body>
