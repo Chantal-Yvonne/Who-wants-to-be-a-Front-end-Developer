@@ -1,21 +1,16 @@
-const userInput = document.getElementById("user-input");
 const startButton = document.getElementById("start-btn");
 const welcomeScreen = document.getElementById("welcome-screen");
 const gameScreen = document.getElementById("game-screen");
+const questionText = document.getElementById("question-text");
+const answerOptions = document.getElementById("answer-options");
 
-
+// Hide Home screen when start button gets clicked. 
 startButton.addEventListener("click",function(){
-    const userName = userInput.value.trim();
-
-    if (userName === ""){
-            alert("Please enter your name");
-    }else {
-            welcomeScreen.classList.add("hidden");
-            gameScreen.classList.remove("hidden");
-
-    }
+    welcomeScreen.classList.add("hidden");
+    gameScreen.classList.remove("hidden");
 });
 
+// Quiz questions
 const questions = [
         {
                 question:"What does HTML stand for?",
@@ -40,6 +35,16 @@ const questions = [
 
 ]
 
-console.log(questions[1].question);
-console.log(questions[0].options[2]);
-console.log(questions[1].answer);
+let currentQuestionIndex = 0;
+
+const currentQuestion = questions[currentQuestionIndex];
+questionText.textContent = currentQuestion.question;
+
+// Create the buttons
+for(let i = 0; i < currentQuestion.options.length; i++){
+let answerBtn = document.createElement("button");
+answerBtn.textContent = currentQuestion.options[i];
+answerBtn.classList.add("answer-btn")
+
+answerOptions.appendChild(answerBtn);
+}

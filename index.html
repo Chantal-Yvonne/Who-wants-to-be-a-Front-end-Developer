@@ -15,10 +15,7 @@
         <section id="welcome-screen">
             <h1>Who wants to be a <span>Frontend Developer?</span></h1>
             <p>Think like a developer. Play to win.</p>
-            <div id="user-info">
-                <input type="text" id="user-input" placeholder="Enter your name">
                 <button id="start-btn">START GAME</button>
-            </div>
         </section>
 <!--Game section  -->
 <section id="game-screen" class="hidden">
@@ -83,19 +80,18 @@
                 <div class="question-heading">
                     <span>question_01.js</span>
                 </div>
-                <h2>What does HTML stand for?</h2>
-                <div class="answer-options">
-                    <button class="answer-btn">A. Hyper Text Markup Language</button>
-                    <button class="answer-btn">B. High Tech Modern Language</button>
-                    <button class="answer-btn">C. Hyper Transfer Main Language</button>
-                    <button class="answer-btn">D. Home Tool Markup Language</button>                </div>
-            </div>
+                <h2 id="question-text"></h2>
+
+                <div class="answer-options" id="answer-options">
+                </div>
         </div>
+         </div>
         <aside class="prize-ladder">
             Prize
         </aside>
 
     </div>
+    
 </section>
     </main>
 
