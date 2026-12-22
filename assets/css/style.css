@@ -182,7 +182,6 @@ h1 span {
 }
 
 
-
 .question-content h2 {
     margin-top: 60px;
 }
@@ -216,7 +215,7 @@ h1 span {
 }
 
 #answer-feedback {
-    font-size: 3rem;
+    font-size: 2rem;
     font-family:monospace;
     width: fit-content;
     margin:20px auto;
@@ -244,7 +243,9 @@ h1 span {
 
 /* PRIZE LADDER */
 
-
+.prize-ladder li.active {
+    color: #ffe135;
+}
 
 
 
